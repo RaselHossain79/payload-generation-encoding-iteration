@@ -305,3 +305,7 @@ Unauthorized use against systems you do not own or have explicit written permiss
 and violates laws such as the Computer Fraud and Abuse Act (CFAA) and similar laws worldwide.
 
 **Always obtain written authorization before testing any system.**
+
+
+## License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
